@@ -13,7 +13,7 @@
         "download-resume",
         "technical-arsenal-full-stack-&-infrastructure"
       ],
-      "contentSummary": "Platform Engineering — System Status: Online"
+      "contentSummary": "AI & Platform Engineering — System Status: Online"
     },
     "/about": {
       "path": "/about",
@@ -244,7 +244,8 @@
       "targets": [
         "experience-1",
         "experience-2",
-        "experience-3"
+        "experience-3",
+        "experience-4"
       ],
       "contentSummary": "experience — •"
     },
@@ -481,12 +482,12 @@
       "action": "clickDetail"
     }
   ],
-  "generatedAt": "2026-07-07T01:18:06.448Z",
+  "generatedAt": "2026-12-10T18:47:29.896Z",
   "framework": "react-router",
   "pageCount": 21,
   "sourceHashes": {
-    "src/components/PortfolioGrid.jsx": "8e4fb7a3a4938e6f1bdd7d5b6ffdb1c8a50d48096f1e505ce588d5594d0bdb98",
-    "src/pages/About.js": "521ac66f8b0822f816a53b344488c5ae07911fd13f7fe2573d6d8d8fcf7601a5",
+    "src/components/PortfolioGrid.jsx": "4a2c8a46509a9e9e7f4b0678500b8ed69acf196a315c5148fa17e2e680b74b1d",
+    "src/pages/About.js": "5b64e284e549c090c658e7616ffbf23649d1413b23416cffaf0423c0f1f86e1d",
     "src/pages/Projects.js": "692a8e58c213a6746c49f55eb91b628560d0661891903f21c5a660d9a88afccb",
     "src/pages/Blog.js": "d5f1499641d9f3878f3638cdbf2df80c5e1eaa10e05f516a9e012db018f22415",
     "src/pages/BlogDetail.js": "c6621acb2fefc09ed84dacfdbd7b548e5b3dd7394f844d3765bac44ffe7907bb",
@@ -503,7 +504,7 @@
     "src/pages/projects/AgentMeshWorkspace.js": "7ae9603c11676c30e67229ea59a7c04ab98d09ba11ebf9321ee560dfece5665f",
     "src/pages/projects/MatrixServer.js": "a84c834760878c1d31b8e8cef518b76ec11167228bcbde10d1a2549ef18ecd8c",
     "src/pages/projects/AgentOrchestrationPlatform.js": "a1a4ada5bd594f02f05c17ed83e8426095ae1c62520ffee8e7ca261b72747912",
-    "src/pages/Experience.js": "94d2739ee290308840be849ec6f1b48aa6848e74e6a80c8935c70a54634e3c08",
+    "src/pages/Experience.js": "3ea859c4335d7899797831dab351ef60609f3ff3ad9f5cf2d69e1019ea8cc50c",
     "src/pages/PathfindingDemo.js": "0b6dee663c9fed7a59bb86d45fbee72eababc0a76b1c3a95bbfa884265ff0bf5",
     "src/pages/Error.js": "66a3374e8333cf4c8151795a8759bed9b1e48aa270e38b61a731ad977068e93b",
     "src/pages/404.js": "45b9cd5e4a812e497b6d8b7997898f2a484cd6d08e23b05b91ee21386c20d104"

@@ -68,13 +68,16 @@ if (!OPENROUTER_API_KEY) {
 const SITE_CONTEXT = `Alessandro Gonzaga's personal portfolio site.
 
 ABOUT ALEX:
-- Platform Engineer at Verizon working on Anti-Spam Systems — architecting adaptive platforms that protect 100M+ messaging endpoints using AI/ML, agentic automation, and vector search
-- Focus areas: TypeScript, React, Kubernetes, Go, Python, infrastructure automation
+- AI Software Engineer at Comcast (AI Platforms - Procurement, Philadelphia, PA) — building reliable, intelligent platforms that bridge robust backend infrastructure with practical, applied AI
+- Previously at Verizon as Platform Engineer (Anti-Spam Systems, protecting 100M+ messaging endpoints) and Network Engineer (Edge & Core Implementation)
+- Focus areas: Applied AI, TypeScript, React, Kubernetes, Go, Python, infrastructure automation
 - Runs a homelab: multi-node Proxmox cluster, Talos Kubernetes, ArgoCD/Tekton CI/CD, Vault, Grafana, Authentik SSO, TrueNAS storage
 
 EXPERIENCE (/experience):
-- Verizon — Platform Engineer, Anti-Spam Systems (current)
-- Previously Network Engineer at Verizon (edge automation, data center audits)
+- Comcast — Software Engineer, AI Platforms - Procurement (Sep 2026 - Present, current)
+- Verizon — Platform Engineer, Anti-Spam Systems (Sep 2025 - Sep 2026)
+- Verizon — Network Engineer, Edge & Core Implementation (Jun 2024 - Sep 2025)
+- Rutgers University — Level 3 Supervisor, Office of Information Technology (May 2022 - Jun 2024)
 
 PROJECTS (/projects):
 - Kaiwa (/projects/kaiwa) — Open-source-intelligence platform grown from a news aggregator: real-time geospatial layer (live aircraft/vessel positions as vector tiles from PostGIS), cross-domain correlation engine fusing news/weather/financial data, unsupervised-ML maritime anomaly detection, autonomous research agent, self-curating RSS feeds (~8 microservices).

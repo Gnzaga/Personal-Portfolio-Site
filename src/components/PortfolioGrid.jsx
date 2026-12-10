@@ -25,10 +25,10 @@ const PortfolioGrid = () => {
               <span className="text-green-500 text-xs md:text-sm font-bold tracking-[0.2em] uppercase">System Status: Online</span>
             </div>
             <h1 className="text-5xl md:text-7xl font-bold text-white mb-4 tracking-tight drop-shadow-lg">
-              Platform <br/> <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-emerald-300">Engineering</span>
+              AI &amp; Platform <br/> <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-emerald-300">Engineering</span>
             </h1>
             <p className="text-xl md:text-2xl text-white/70 font-light">
-              Reliability, Scale, &amp; Intelligent Automation
+              Applied AI, Reliability, &amp; Intelligent Automation
             </p>
           </div>
         </GlassCard>
@@ -49,10 +49,10 @@ const PortfolioGrid = () => {
           <div className="p-8 flex-grow flex flex-col justify-between">
             <div>
               <h2 className="text-3xl font-bold text-white mb-1">Alessandro Gonzaga</h2>
-              <p className="text-lg text-green-500 mb-4 font-medium">Builder / Engineer</p>
+              <p className="text-lg text-green-500 mb-4 font-medium">AI Software Engineer @ Comcast</p>
               <div className="flex items-center text-white/50 text-sm mb-6">
                 <MapPin className="w-4 h-4 mr-2 text-green-600" />
-                <span>New York Metropolitan Area</span>
+                <span>Greater Philadelphia</span>
               </div>
             </div>
 

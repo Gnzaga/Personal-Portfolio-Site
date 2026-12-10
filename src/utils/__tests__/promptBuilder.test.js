@@ -119,5 +119,6 @@ describe('systemMessage', () => {
   it('contains resume content', () => {
     expect(systemMessage).toContain('Rutgers University');
     expect(systemMessage).toContain('Verizon');
+    expect(systemMessage).toContain('Comcast');
   });
 });
