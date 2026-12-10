@@ -51,11 +51,13 @@ const ExperienceCard = ({ title, company, duration, location, type, details }) =
  * Experience Component
  */
 const Experience = () => {
-  const [currentDuration, setCurrentDuration] = useState('');
+  const [comcastDuration, setComcastDuration] = useState('');
+  const [platformEngineerDuration, setPlatformEngineerDuration] = useState('');
   const [networkEngineerDuration, setNetworkEngineerDuration] = useState('');
 
   useEffect(() => {
-    setCurrentDuration(calculateDuration('2025-09-01'));
+    setComcastDuration(calculateDuration('2026-09-01'));
+    setPlatformEngineerDuration(calculateDuration('2025-09-01', '2026-09-01'));
     setNetworkEngineerDuration(calculateDuration('2024-06-01', '2025-09-01'));
   }, []);
 
@@ -76,7 +78,7 @@ const Experience = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
           >
-            Building scalable infrastructure and leading technical teams
+            Building intelligent AI platforms and scalable infrastructure
           </motion.p>
         </div>
         
@@ -85,22 +87,39 @@ const Experience = () => {
           <div className="absolute left-[20px] top-0 bottom-0 w-0.5 bg-gradient-to-b from-green-800/50 via-white/20 to-transparent hidden md:block"></div>
           
           <StaggeredList>
-            {/* Platform Engineer, Anti-Spam Systems */}
+            {/* Software Engineer, AI Platforms - Procurement */}
             <div className="pl-0 md:pl-12 relative">
                <div className="absolute left-[16px] top-8 w-3 h-3 bg-green-700 rounded-full shadow-[0_0_15px_rgba(21,128,61,0.8)] hidden md:block z-10"></div>
                <div data-agent-target="experience-1">
                 <ExperienceCard
+                  title="Software Engineer, AI Platforms - Procurement"
+                  company="Comcast"
+                  type="Full-time"
+                  duration={`Sep 2026 - Present · ${comcastDuration}`}
+                  location="Philadelphia, PA"
+                  details={[
+                    "Building reliable, intelligent AI platforms for Procurement, bridging robust backend infrastructure with practical, applied AI."
+                  ]}
+                />
+               </div>
+            </div>
+
+            {/* Platform Engineer, Anti-Spam Systems */}
+            <div className="pl-0 md:pl-12 relative">
+               <div className="absolute left-[16px] top-8 w-3 h-3 bg-green-800/50 rounded-full hidden md:block z-10"></div>
+               <div data-agent-target="experience-2">
+                <ExperienceCard
                   title="Platform Engineer, Anti-Spam Systems"
                   company="Verizon"
                   type="Full-time"
-                  duration={`Sep 2025 - Present · ${currentDuration}`}
+                  duration={`Sep 2025 - Sep 2026 · ${platformEngineerDuration}`}
                   location="Bedminster, NJ · Hybrid"
                   details={[
-                    "Operate and extend platform protecting 100M+ messaging endpoints from spam across Verizon's internal and inter-carrier networks.",
+                    "Operated and extended platform protecting 100M+ messaging endpoints from spam across Verizon's internal and inter-carrier networks.",
                     "Replaced legacy OpenStack+Heat workflows with Terraform-based VM orchestration, reducing deployment time from 3-4 hours (6 VMs) to 5 minutes (62 VMs across 4 tenant spaces in multiple states).",
                     "Built URL intelligence microservice in Go processing 3,100+ IP/s for ASN lookups; implemented warm caching layer that increased DNS throughput from 120/s to 75,000+/s for repeated domains.",
-                    "Developed agentic workflow that navigates our environment to detect spam patterns and generate threat intelligence reports, reducing manual investigation time.",
-                    "Designed data lake architecture for spam intelligence pipeline (BigQuery, Apache NiFi, Redis) with retention policies—currently driving cross-org alignment for implementation."
+                    "Developed agentic workflow to navigate the environment, detect spam patterns, and generate threat intelligence reports, reducing manual investigation time.",
+                    "Designed data lake architecture for spam intelligence pipeline (BigQuery, Apache NiFi, Redis) with retention policies and drove cross-org alignment for implementation."
                   ]}
                 />
                </div>
@@ -109,7 +128,7 @@ const Experience = () => {
             {/* Network Engineer Experience */}
             <div className="pl-0 md:pl-12 relative">
               <div className="absolute left-[16px] top-8 w-3 h-3 bg-green-800/50 rounded-full hidden md:block z-10"></div>
-              <div data-agent-target="experience-2">
+              <div data-agent-target="experience-3">
                 <ExperienceCard
                   title="Network Engineer, Edge & Core Implementation"
                   company="Verizon"
@@ -128,7 +147,7 @@ const Experience = () => {
             {/* Rutgers University - Office of Information Technology */}
             <div className="pl-0 md:pl-12 relative">
               <div className="absolute left-[16px] top-8 w-3 h-3 bg-green-800/50 rounded-full hidden md:block z-10"></div>
-              <div data-agent-target="experience-3">
+              <div data-agent-target="experience-4">
                 <ExperienceCard
                   title="Level 3 Supervisor, Office of Information Technology"
                   company="Rutgers University"

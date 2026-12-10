@@ -8,7 +8,7 @@
     "apiKeyEnv": "OPENROUTER_API_KEY"
   },
   "site": {
-    "context": "Alessandro Gonzaga's personal portfolio site. Full-stack engineer with a focus on TypeScript, React, Kubernetes, and homelab infrastructure. Shows projects, blog posts, and professional experience.",
+    "context": "Alessandro Gonzaga's personal portfolio site. AI Software Engineer at Comcast with a focus on applied AI, platform engineering, TypeScript, React, Kubernetes, and homelab infrastructure. Shows projects, blog posts, and professional experience.",
     "scope": "public"
   },
   "rag": {

@@ -35,7 +35,7 @@ const Footer = () => {
               Alessandro Gonzaga
             </h2>
             <p className="text-white/60 text-sm leading-relaxed max-w-xs mx-auto md:mx-0">
-              Platform Engineer passionate about building scalable infrastructure and innovative solutions.
+              AI Software Engineer building reliable, intelligent platforms and scalable infrastructure.
             </p>
           </div>
 

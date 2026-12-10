@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { User, Code, Users, Award, Briefcase, Zap, Server, Shield } from 'lucide-react';
+import { User, Code, Users, Briefcase, Zap, Server } from 'lucide-react';
 import StaggeredList from '../components/StaggeredList';
 import SkillsComponent from '../components/SkillsComponent';
 import GlassCard from '../components/GlassCard';
@@ -24,7 +24,7 @@ const About = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
           >
-            Platform Engineer building scalable infrastructure and security systems
+            AI Software Engineer building reliable, intelligent platforms and scalable infrastructure
           </motion.p>
         </div>
 
@@ -42,9 +42,9 @@ const About = () => {
                     <h2 className="text-2xl font-bold text-white">Passionate Technologist</h2>
                   </div>
                   <p className="text-white/80 text-lg leading-relaxed">
-                    I am <span className="text-green-500 font-semibold">Alessandro Gonzaga</span>, a Platform Engineer at Verizon specializing in Anti-Spam Systems.
-                    I operate and extend platforms protecting 100M+ messaging endpoints, building microservices in Go,
-                    designing data lake architectures, and driving automation with Terraform and agentic AI workflows.
+                    I am <span className="text-green-500 font-semibold">Alessandro Gonzaga</span>, an AI Software Engineer at Comcast with a background in platform engineering, distributed systems, and automation.
+                    I focus on building reliable, intelligent platforms that bridge robust backend infrastructure with practical, applied AI.
+                    Previously at Verizon, I engineered automated network defenses and maintained critical virtual infrastructure protecting 100M+ messaging endpoints.
                   </p>
                 </div>
                 <div className="w-40 h-40 flex-shrink-0 rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(21,128,61,0.3)] border-4 border-green-800/30 overflow-hidden">
@@ -77,19 +77,19 @@ const About = () => {
             <div>
               <div className="flex items-center gap-3 mb-4">
                  <Briefcase className="w-6 h-6 text-green-500" />
-                 <h3 className="text-2xl font-bold text-white">Current Role at Verizon</h3>
+                 <h3 className="text-2xl font-bold text-white">Current Role at Comcast</h3>
               </div>
               <p className="text-white/80 text-lg leading-relaxed">
-                At Verizon, I operate and extend the platform protecting 100M+ messaging endpoints from spam.
-                My work includes replacing legacy workflows with Terraform-based orchestration, building Go
-                microservices for URL intelligence, and designing data lake architectures.
+                At Comcast, I am a Software Engineer on the AI Platforms – Procurement team in Philadelphia.
+                I focus on building reliable, intelligent platforms that bridge robust backend infrastructure
+                with practical, applied AI.
               </p>
             </div>
             <div className="grid grid-cols-1 gap-3">
               {[
-                { label: "Anti-Spam Platform Engineering", icon: Shield },
-                { label: "Infrastructure Automation (Terraform, Go)", icon: Server },
-                { label: "Data & Intelligence Pipelines", icon: Zap },
+                { label: "AI Platforms & Applied AI", icon: Zap },
+                { label: "Backend & Distributed Systems", icon: Server },
+                { label: "Infrastructure & Systems Automation", icon: Code },
                 { label: "Cross-org Technical Leadership", icon: Users }
               ].map((item, index) => (
                   <div key={index} className="flex items-center space-x-3 bg-white/5 p-3 rounded-lg border border-white/5 hover:bg-white/10 transition-colors">
@@ -114,9 +114,9 @@ const About = () => {
                </h3>
                <ul className="space-y-4">
                 {[
-                    "Anti-Spam & Security Platforms",
+                    "AI Platforms & Agentic Workflows",
                     "Infrastructure Automation (Terraform, Ansible)",
-                    "Data Pipelines (BigQuery, NiFi, Redis)",
+                    "Distributed Systems & Data Pipelines",
                     "Kubernetes & Container Orchestration"
                 ].map((skill, i) => (
                     <li key={i} className="flex items-center space-x-3 group">
